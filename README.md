@@ -1,36 +1,8 @@
 # odin-recipes
-🍽️ Odin Recipes Website
+💻 | Odin Project - Recipe website (Foundations)
+    A simple recipe website featuring three dishes: Chicken Wings, Pasta, and American Burgers. The homepage contains links that navigate to a separate page for each recipe. Each recipe page includes a heading, an image of the dish, a short description, a list of ingredients, and a link to return to the homepage.
 
-A simple multi-page recipe website built as part of The Odin Project Foundations course.
+This project was created to practice basic HTML structure, page navigation, and organizing content across multiple webpages.
 
-📖 About the Project
-
-This project focuses on building a basic recipe website using HTML. The website acts as a small recipe library where users can explore different food recipes, navigate between multiple pages, and find instructions for preparing various dishes.
-
-Each recipe has its own dedicated page, featuring images, ingredient lists, and step-by-step cooking instructions.
-
-The main goal of this project was to practice and strengthen fundamental HTML skills while learning how to structure and organize a website.
-
-✨ Features
-
-Multiple pages connected through navigation links.
-
-A homepage displaying a collection of food recipes.
-
-Individual recipe pages with descriptions and cooking instructions.
-
-Images to showcase different dishes.
-
-Organized ingredient lists.
-
-Step-by-step cooking instructions.
-
-Internal links for easy navigation between pages.
-
-🛠️ Technologies Used
-
-HTML5 – Website structure and content.
-
-Git – Version control.
-
-GitHub – Repository hosting and project management.
+👨 | What did i learn?
+    Through this project, I learned how to create basic websites using HTML. I practiced adding images, creating links between pages, file structure, using headings and paragraphs, and organizing content to make a simple and easy-to-navigate website.
